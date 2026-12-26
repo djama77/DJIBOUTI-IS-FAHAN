@@ -1,7 +1,7 @@
 # DJIBOUTI IS FAHAN
 ### Les langues de Djibouti à l'ère de l'intelligence artificielle
 
-![Statut](https://img.shields.io/badge/statut-cadrage%20et%20conception-blue)
+![Statut](https://img.shields.io/badge/statut-prototype%20technique%20initial-orange)
 ![Licence](https://img.shields.io/badge/licence-%C3%A0%20d%C3%A9finir-lightgrey)
 ![Langues](https://img.shields.io/badge/langues-4-orange)
 
@@ -12,7 +12,7 @@
 - Arabe
 - Afar
 
-**État du projet :** phase de cadrage et de conception. Ce README constitue le cahier des charges de référence ; les fonctionnalités décrites sont des objectifs à réaliser et ne doivent pas être considérées comme déjà opérationnelles. La licence Apache-2.0 est une proposition à confirmer avant l'ajout du fichier `LICENSE`.
+**État du projet :** cahier des charges documenté et premier squelette technique disponible. L'interface web et l'API initiale sont en place ; la transcription réelle, la traduction et la synthèse vocale ne sont pas encore opérationnelles. La licence Apache-2.0 est une proposition à confirmer avant l'ajout du fichier `LICENSE`.
 
 Le projet privilégie une approche progressive, mesurable, respectueuse des communautés linguistiques et fondée sur des données dont l'origine, les conditions d'utilisation et le consentement sont documentés.
 
@@ -51,8 +51,13 @@ Le projet privilégie une approche progressive, mesurable, respectueuse des comm
 - [Protocole d'évaluation linguistique](docs/evaluation-linguistique.md)
 - [Feuille de route](docs/feuille-de-route.md)
 - [Inventaire des modèles, corpus et licences](docs/inventaire-modeles-et-corpus.md)
+- [Prototype MVP v0.1 : installation, fonctions et limites](docs/prototype-mvp-v0.1.md)
 
 ---
+
+## Prototype technique initial (v0.1)
+
+Le dépôt contient désormais une première interface web dans `frontend/` et une API FastAPI dans `backend/`. Cette version permet de sélectionner l'une des quatre langues, de préparer l'envoi d'un fichier audio et de vérifier les premiers endpoints de l'API. Le moteur ASR n'est volontairement pas encore connecté : l'API renvoie un statut explicite plutôt que de fabriquer une transcription. Les étapes de lancement et les limites sont décrites dans [le guide du prototype](docs/prototype-mvp-v0.1.md).
 
 ## 1. Présentation du projet
 
