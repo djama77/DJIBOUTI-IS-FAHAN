@@ -2,7 +2,7 @@
 ### Les langues de Djibouti à l'ère de l'intelligence artificielle
 
 ![Statut](https://img.shields.io/badge/statut-cadrage%20et%20conception-blue)
-![Licence](https://img.shields.io/badge/licence-Apache--2.0-green)
+![Licence](https://img.shields.io/badge/licence-%C3%A0%20d%C3%A9finir-lightgrey)
 ![Langues](https://img.shields.io/badge/langues-4-orange)
 
 **DJIBOUTI IS FAHAN** est un projet open source visant à concevoir une plateforme d'intelligence artificielle vocale et linguistique adaptée à Djibouti et à la Corne de l'Afrique. Le projet ambitionne de faciliter la reconnaissance vocale, la transcription, la traduction et, lorsque les données et les évaluations le permettent, la synthèse vocale dans quatre langues :
@@ -11,6 +11,8 @@
 - Somali
 - Arabe
 - Afar
+
+**État du projet :** phase de cadrage et de conception. Ce README constitue le cahier des charges de référence ; les fonctionnalités décrites sont des objectifs à réaliser et ne doivent pas être considérées comme déjà opérationnelles. La licence Apache-2.0 est une proposition à confirmer avant l'ajout du fichier `LICENSE`.
 
 Le projet privilégie une approche progressive, mesurable, respectueuse des communautés linguistiques et fondée sur des données dont l'origine, les conditions d'utilisation et le consentement sont documentés.
 
@@ -312,7 +314,7 @@ Les projets ci-dessous constituent des pistes d'étude et non des dépendances d
 | [Africa-Whisper](https://github.com/AfriSpeech/africa-whisper) | Piste pour la reconnaissance vocale multilingue africaine. | Performances réelles sur les quatre langues ciblées. |
 | [VoiceLink Core](https://github.com/Neuravox-Foundation/voicelink-core) | Pipeline de traitement et de préparation de données vocales. | Compatibilité, maintenance et licences. |
 | [AfricanVoices](https://github.com/neulab/africanvoices) | Ressources de recherche en synthèse vocale africaine. | Couverture linguistique et droits des voix. |
-| [Ogaal ASR](https://github.com/) | Piste de recherche pour la reconnaissance vocale en somali. | Retrouver et vérifier le dépôt exact, le modèle et sa licence avant adoption. |
+| [Recherche GitHub « Ogaal ASR »](https://github.com/search?q=Ogaal+ASR&type=repositories) | Piste de recherche pour la reconnaissance vocale en somali. | Retrouver et vérifier le dépôt exact, le modèle et sa licence avant adoption. |
 | [Hugging Face](https://huggingface.co/) | Hébergement et découverte de modèles et corpus. | Examiner chaque fiche de modèle et chaque licence. |
 
 **Règle de sélection :** aucun modèle ne sera intégré en production uniquement sur la base de sa popularité ou d'une annonce de couverture linguistique. Il devra passer des tests sur des données représentatives, indépendantes et autorisées.
