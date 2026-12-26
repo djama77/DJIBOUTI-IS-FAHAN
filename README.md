@@ -50,6 +50,7 @@ Le projet privilégie une approche progressive, mesurable, respectueuse des comm
 - [Données, collecte et consentement](docs/donnees-et-consentement.md)
 - [Protocole d'évaluation linguistique](docs/evaluation-linguistique.md)
 - [Feuille de route](docs/feuille-de-route.md)
+- [Inventaire des modèles, corpus et licences](docs/inventaire-modeles-et-corpus.md)
 
 ---
 
