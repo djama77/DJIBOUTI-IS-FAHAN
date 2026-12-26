@@ -15,6 +15,10 @@ class FakeASRProvider(ASRProvider):
     async def transcribe(self, audio: bytes, language: str, content_type: str = "audio/wav"):
         return TranscriptionResult(text="Bonjour Djibouti", language=language, provider=self.name, language_probability=0.99)
 
+class FakeWhisperProvider(FakeASRProvider):
+    name = "faster-whisper"
+
+
 class DisabledASRProvider(ASRProvider):
     name = "disabled"
 
@@ -53,7 +57,7 @@ def test_returns_service_unavailable_without_asr(monkeypatch):
     assert response.status_code == 503
 
 def test_afar_requires_a_dedicated_engine(monkeypatch):
-    monkeypatch.setattr(main, "get_asr_provider", lambda: FakeASRProvider())
+    monkeypatch.setattr(main, "get_asr_provider", lambda: FakeWhisperProvider())
     response = client.post("/api/v1/transcriptions?language=aa", files={"audio": ("sample.wav", b"RIFFdata", "audio/wav")})
     assert response.status_code == 422
 
