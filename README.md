@@ -43,6 +43,14 @@ Le projet privilégie une approche progressive, mesurable, respectueuse des comm
 19. [Indicateurs de réussite](#19-indicateurs-de-réussite)
 20. [Contribution et prochaines étapes](#20-contribution-et-prochaines-étapes)
 
+### Documents détaillés
+
+- [Cahier des charges fonctionnel](docs/cahier-des-charges-fonctionnel.md)
+- [Architecture technique cible](docs/architecture-technique.md)
+- [Données, collecte et consentement](docs/donnees-et-consentement.md)
+- [Protocole d'évaluation linguistique](docs/evaluation-linguistique.md)
+- [Feuille de route](docs/feuille-de-route.md)
+
 ---
 
 ## 1. Présentation du projet
