@@ -1,7 +1,7 @@
 # DJIBOUTI IS FAHAN
 ### Les langues de Djibouti à l'ère de l'intelligence artificielle
 
-![Statut](https://img.shields.io/badge/statut-prototype%20technique%20initial-orange)
+![Statut](https://img.shields.io/badge/statut-MVP%20technique%20v0.2-orange)
 ![Licence](https://img.shields.io/badge/licence-%C3%A0%20d%C3%A9finir-lightgrey)
 ![Langues](https://img.shields.io/badge/langues-4-orange)
 
@@ -12,7 +12,7 @@
 - Arabe
 - Afar
 
-**État du projet :** cahier des charges documenté et premier squelette technique disponible. L'interface web et l'API initiale sont en place ; la transcription réelle, la traduction et la synthèse vocale ne sont pas encore opérationnelles. La licence Apache-2.0 est une proposition à confirmer avant l'ajout du fichier `LICENSE`.
+**État du projet :** MVP technique v0.2. L'interface web, l'API, les tests API et un adaptateur optionnel faster-whisper sont intégrés. La transcription réelle nécessite l'installation du moteur et le téléchargement d'un modèle ; la qualité linguistique n'est pas encore validée. La traduction et la synthèse vocale ne sont pas encore implémentées. La licence Apache-2.0 reste une proposition à confirmer.
 
 Le projet privilégie une approche progressive, mesurable, respectueuse des communautés linguistiques et fondée sur des données dont l'origine, les conditions d'utilisation et le consentement sont documentés.
 
@@ -51,7 +51,7 @@ Le projet privilégie une approche progressive, mesurable, respectueuse des comm
 - [Protocole d'évaluation linguistique](docs/evaluation-linguistique.md)
 - [Feuille de route](docs/feuille-de-route.md)
 - [Inventaire des modèles, corpus et licences](docs/inventaire-modeles-et-corpus.md)
-- [Prototype MVP v0.1 : installation, fonctions et limites](docs/prototype-mvp-v0.1.md)
+- [Prototype MVP v0.2 : installation, ASR et tests](docs/prototype-mvp-v0.1.md)
 
 ---
 
