@@ -51,13 +51,13 @@ Le projet privilégie une approche progressive, mesurable, respectueuse des comm
 - [Protocole d'évaluation linguistique](docs/evaluation-linguistique.md)
 - [Feuille de route](docs/feuille-de-route.md)
 - [Inventaire des modèles, corpus et licences](docs/inventaire-modeles-et-corpus.md)
-- [Prototype MVP v0.2 : installation, ASR et tests](docs/prototype-mvp-v0.1.md)
+- [Prototype MVP v0.2 : installation, ASR et tests](docs/prototype-mvp-v0.2.md)
 
 ---
 
 ## Prototype technique initial (v0.1)
 
-Le dépôt contient désormais une première interface web dans `frontend/` et une API FastAPI dans `backend/`. Cette version permet de sélectionner l'une des quatre langues, de préparer l'envoi d'un fichier audio et de vérifier les premiers endpoints de l'API. Le moteur ASR n'est volontairement pas encore connecté : l'API renvoie un statut explicite plutôt que de fabriquer une transcription. Les étapes de lancement et les limites sont décrites dans [le guide du prototype](docs/prototype-mvp-v0.1.md).
+Le dépôt contient désormais une première interface web dans `frontend/` et une API FastAPI dans `backend/`. Cette version permet de sélectionner l'une des quatre langues, de préparer l'envoi d'un fichier audio et de vérifier les premiers endpoints de l'API. Le moteur ASR n'est volontairement pas encore connecté : l'API renvoie un statut explicite plutôt que de fabriquer une transcription. Les étapes de lancement et les limites sont décrites dans [le guide du prototype](docs/prototype-mvp-v0.2.md).
 
 ## 1. Présentation du projet
 
